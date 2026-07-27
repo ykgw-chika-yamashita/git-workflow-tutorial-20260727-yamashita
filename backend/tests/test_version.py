@@ -9,7 +9,7 @@ def test_version_returns_required_fields():
     res = client.get("/api/version")
     assert res.status_code == 200
     body = res.json()
-    assert {"service", "version", "git_sha", "image_digest", "environment"} <= body.keys()
+    assert {"service", "version", "git_sha", "image_digest", "environment","region"} <= body.keys()
 
 
 def test_healthz():
